@@ -18,7 +18,7 @@ Add this into `renovate.json`:
 
 ```json
 {
-	"extends": ["github>Khushal-ag/renovate-config"]
+	"extends": ["github>Manjil246/renovate-config"]
 }
 ```
 
@@ -43,13 +43,13 @@ _Note: It may take up to 24h for the [contrib.rocks][contrib-rocks] plugin to up
 
 <!----------------------------------{ Labels }--------------------------------->
 
-[ci]: https://github.com/Khushal-ag/renovate-config/workflows/test/badge.svg?branch=master
+[ci]: https://github.com/Manjil246/renovate-config/workflows/test/badge.svg?branch=master
 [views]: https://komarev.com/ghpvc/?username=renovate-config&label=view%20counter&color=red&style=flat
-[repo-size]: https://img.shields.io/github/repo-size/Khushal-ag/renovate-config
-[issues]: https://img.shields.io/github/issues-raw/Khushal-ag/renovate-config
-[license]: https://img.shields.io/github/license/Khushal-ag/renovate-config
-[forks]: https://img.shields.io/github/forks/Khushal-ag/renovate-config?style=flat
-[stars]: https://img.shields.io/github/stars/Khushal-ag/renovate-config
-[contributors]: https://contrib.rocks/image?repo=Khushal-ag/renovate-config&max=500
-[contributors-graph]: https://github.com/Khushal-ag/renovate-config/graphs/contributors
-[contrib-rocks]: https://contrib.rocks/preview?repo=Khushal-ag%2Frenovate-config
+[repo-size]: https://img.shields.io/github/repo-size/Manjil246/renovate-config
+[issues]: https://img.shields.io/github/issues-raw/Manjil246/renovate-config
+[license]: https://img.shields.io/github/license/Manjil246/renovate-config
+[forks]: https://img.shields.io/github/forks/Manjil246/renovate-config?style=flat
+[stars]: https://img.shields.io/github/stars/Manjil246/renovate-config
+[contributors]: https://contrib.rocks/image?repo=Manjil246/renovate-config&max=500
+[contributors-graph]: https://github.com/Manjil246/renovate-config/graphs/contributors
+[contrib-rocks]: https://contrib.rocks/preview?repo=Manjil246%2Frenovate-config

@@ -1,5 +1,5 @@
 {
-	"name": "@Khushal-ag/renovate-config",
+	"name": "@Manjil246/renovate-config",
 	"private": true,
 	"description": "Presets for Open Source Libraries",
 	"version": "1.0.0",
@@ -10,7 +10,7 @@
 	"devDependencies": {
 		"renovate": "^41.76.0"
 	},
-	"repository": "git@github.com:Khushal-ag/renovate-config.git",
-	"author": "Khushal Agarwal <starkhush5@gmail.com>",
+	"repository": "git@github.com:Manjil246/renovate-config.git",
+	"author": "Manjil Dhungana <manjildhungana8@gmail.com>",
 	"license": "MIT"
 }
